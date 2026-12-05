@@ -61,7 +61,8 @@ The application uses Python's standard library and does not require third-party 
 ## Project Structure
 ```text
 infrastructure-health-monitor/
-│
+├── .gitignore
+├── README.md
 ├── config.json
 ├── diagnostics.py
 ├── disk_monitor.py
@@ -69,8 +70,6 @@ infrastructure-health-monitor/
 ├── monitor.py
 ├── network_monitor.py
 ├── sample_infrastructure.log
-├── README.md
-├── .gitignore
 ├── monitoring-results.png
 ├── unit-test.png
 ├── test_diagnostics.py
