@@ -238,3 +238,13 @@ Potential development improvements include:
 ## Project Purpose
 
 Developed as an independent software engineering project to demonstrate practical Python development, infrastructure monitoring, network diagnostics, automated troubleshooting, log analysis, structured reporting, exception handling, and software validation through unit testing.
+
+## Project Screenshots
+
+### Infrastructure Health Monitor
+
+![Monitoring Results](monitoring-results.png)
+
+### Automated Unit Tests
+
+![Unit Test Results](unit-test.png)
