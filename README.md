@@ -59,7 +59,7 @@ flowchart TD
 The application uses Python's standard library and does not require third-party Python packages.
 
 ## Project Structure
-
+```text
 infrastructure-health-monitor/
 │
 ├── config.json
