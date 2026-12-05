@@ -1,0 +1,22 @@
+{
+    "disk_monitoring": {
+        "warning_threshold": 85,
+        "critical_threshold": 95
+    },
+    "network_monitoring": {
+        "services": [
+            {
+                "host": "google.com",
+                "port": 443
+            },
+            {
+                "host": "google.com",
+                "port": 80
+            },
+            {
+                "host": "localhost",
+                "port": 9999
+            }
+        ]
+    }
+}
