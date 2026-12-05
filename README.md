@@ -60,7 +60,6 @@ The application uses Python's standard library and does not require third-party 
 
 ## Project Structure
 
-```text
 infrastructure-health-monitor/
 │
 ├── config.json
@@ -72,12 +71,12 @@ infrastructure-health-monitor/
 ├── sample_infrastructure.log
 ├── README.md
 ├── .gitignore
-│
-└── tests/
-    ├── test_diagnostics.py
-    ├── test_disk.py
-    ├── test_log_analyzer.py
-    └── test_network.py
+├── monitoring-results.png
+├── unit-test.png
+├── test_diagnostics.py
+├── test_disk.py
+├── test_log_analyzer.py
+└── test_network.py
 ```
 
 Generated application logs and monitoring reports are excluded from the repository.
@@ -171,7 +170,7 @@ The application performs the following operations:
 Execute the complete test suite:
 
 ```bash
-python -m unittest discover -s tests -v
+python -m unittest discover -v
 ```
 
 The current test suite contains 15 tests covering disk monitoring, network connectivity, diagnostic classification, and log analysis.
